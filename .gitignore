@@ -1,0 +1,14 @@
+# Never commit BMW content, firmware, backups or personal vehicle data
+*.iso
+*.bin
+*.pkl
+*.elf
+*.zip
+ID6_F06/
+Backup_original/
+F11_Builder_*/
+F11_Extracted*/
+F11_Converter_*/
+FA/
+*FA*.xml
+__pycache__/
